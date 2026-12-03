@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: If you use FrameRouter, please cite the paper below.
+title: FrameRouter
+authors:
+  - family-names: Luo
+    given-names: Bingjun
+  - family-names: Guo
+    given-names: Jialin
+  - family-names: Li
+    given-names: Siqi
+repository-code: https://github.com/bingjunluo/FrameRouter
+preferred-citation:
+  type: article
+  title: "FrameRouter: Frame Budget Routing for Long-Video Understanding on Video-MME-v2 and Beyond"
+  authors:
+    - family-names: Luo
+      given-names: Bingjun
+    - family-names: Guo
+      given-names: Jialin
+    - family-names: Li
+      given-names: Siqi
+  journal: arXiv
+  year: 2026
+  url: https://arxiv.org/abs/2611.23055

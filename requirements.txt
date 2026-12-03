@@ -1,0 +1,9 @@
+decord
+numpy
+pandas
+Pillow
+pyarrow
+requests
+torch
+tqdm
+transformers
