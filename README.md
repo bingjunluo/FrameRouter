@@ -4,10 +4,11 @@
 
 Bingjun Luo · Jialin Guo · Siqi Li
 
-[![NeurIPS 2026](https://img.shields.io/badge/NeurIPS_2026-6f42c1.svg)](https://openreview.net/forum?id=61Yi6KS7Ek)
+![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-6f42c1.svg)
 [![arXiv · 2611.23055](https://img.shields.io/badge/arXiv-2611.23055-b31b1b.svg)](https://arxiv.org/abs/2611.23055)
+[![Project Page](https://img.shields.io/badge/Project-Page-0E7490.svg?labelColor=555555)](https://bingjunluo.github.io/FrameRouter/)
 [![Dataset · Video-MME-v2](https://img.shields.io/badge/Dataset-Video--MME--v2-387e66.svg)](https://huggingface.co/datasets/MME-Benchmarks/Video-MME-v2/tree/main)
-[![FrameRouter code · MIT](https://img.shields.io/badge/FrameRouter_code-MIT-blue.svg)](#license)
+[![Code license · MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](#license)
 
 [Overview](#overview) · [Quick Start](#quick-start) · [Evaluation](#evaluation) · [Method to Code](#method-to-code) · [Results](#results) · [Citation](#citation)
 
@@ -26,7 +27,7 @@ FrameRouter is a training-free method for long-video question answering. A text-
 
 ## Quick Start
 
-Run the commands below from the repository root on x86-64 Linux with Python 3.10. The client sends requests to a running model server.
+Run the commands below from the repository root with Python 3.10 or newer. The client sends requests to a running model server.
 
 ### 1. Install client dependencies
 
@@ -74,7 +75,7 @@ The wrapper runs the Thinking configuration with interleaved subtitles and a mea
 
 The full benchmark command runs question routing, answer inference, and Video-MME-v2 scoring. The `nframe` column in `routes.tsv` records the allocated budget and averages 64 with the default settings.
 
-The Video-MME-v2 evaluator is adapted from the [upstream evaluator](https://github.com/MME-Benchmarks/Video-MME-v2/blob/b24176a14506c48a9f3e156d9f20068db6c4782b/evaluation/test_video_mme_v2.py).
+The answer stage uses the prompt format from the official Video-MME-v2 evaluation script. The `framerouter/scoring.py` module wraps Video-MME-v2 scoring.
 
 ### Output files
 
