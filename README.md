@@ -7,7 +7,7 @@ Bingjun Luo · Jialin Guo · Siqi Li
 ![NeurIPS 2026](https://img.shields.io/badge/NeurIPS-2026-6f42c1.svg)
 [![Project Page](https://img.shields.io/badge/Project-Page-0E7490.svg?labelColor=555555)](https://bingjunluo.github.io/FrameRouter/)
 [![arXiv · 2611.23055](https://img.shields.io/badge/arXiv-2611.23055-b31b1b.svg)](https://arxiv.org/abs/2611.23055)
-[![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=202020)](https://huggingface.co/papers/2611.23055)
+[![Hugging Face Paper](https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E.svg?labelColor=555555)](https://huggingface.co/papers/2611.23055)
 [![Dataset · Video-MME-v2](https://img.shields.io/badge/Dataset-Video--MME--v2-387e66.svg)](https://huggingface.co/datasets/MME-Benchmarks/Video-MME-v2/tree/main)
 [![Code license · MIT](https://img.shields.io/badge/Code-MIT-blue.svg)](#license)
 
